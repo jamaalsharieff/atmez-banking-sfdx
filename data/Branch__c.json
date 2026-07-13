@@ -1,0 +1,26 @@
+{
+  "records": [
+    {
+      "attributes": {
+        "type": "Branch__c",
+        "referenceId": "BranchRef1"
+      },
+      "Branch_Name__c": "Downtown Financial Center",
+      "Address__c": "100 Market St",
+      "City__c": "San Francisco",
+      "Country__c": "United States",
+      "Phone__c": "4155551000"
+    },
+    {
+      "attributes": {
+        "type": "Branch__c",
+        "referenceId": "BranchRef2"
+      },
+      "Branch_Name__c": "Uptown Plaza Branch",
+      "Address__c": "45 Elm Ave",
+      "City__c": "Austin",
+      "Country__c": "United States",
+      "Phone__c": "5125552000"
+    }
+  ]
+}

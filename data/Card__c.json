@@ -1,0 +1,26 @@
+{
+  "records": [
+    {
+      "attributes": {
+        "type": "Card__c",
+        "referenceId": "CardRef1"
+      },
+      "Card_Number_Masked__c": "**** **** **** 4821",
+      "Card_Type__c": "Debit",
+      "Expiry_Date__c": "2028-09-30",
+      "Status__c": "Active",
+      "Bank_Account__c": "@AcctRef1"
+    },
+    {
+      "attributes": {
+        "type": "Card__c",
+        "referenceId": "CardRef2"
+      },
+      "Card_Number_Masked__c": "**** **** **** 7734",
+      "Card_Type__c": "Credit",
+      "Expiry_Date__c": "2027-05-31",
+      "Status__c": "Active",
+      "Bank_Account__c": "@AcctRef3"
+    }
+  ]
+}

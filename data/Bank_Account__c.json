@@ -1,0 +1,48 @@
+{
+  "records": [
+    {
+      "attributes": {
+        "type": "Bank_Account__c",
+        "referenceId": "AcctRef1"
+      },
+      "Account_Type__c": "Checking",
+      "Balance__c": 4520.75,
+      "Status__c": "Active",
+      "Bank_Customer__c": "@CustRef1",
+      "Branch__c": "@BranchRef1"
+    },
+    {
+      "attributes": {
+        "type": "Bank_Account__c",
+        "referenceId": "AcctRef2"
+      },
+      "Account_Type__c": "Savings",
+      "Balance__c": 15230.0,
+      "Status__c": "Active",
+      "Bank_Customer__c": "@CustRef1",
+      "Branch__c": "@BranchRef1"
+    },
+    {
+      "attributes": {
+        "type": "Bank_Account__c",
+        "referenceId": "AcctRef3"
+      },
+      "Account_Type__c": "Checking",
+      "Balance__c": 980.4,
+      "Status__c": "Active",
+      "Bank_Customer__c": "@CustRef2",
+      "Branch__c": "@BranchRef2"
+    },
+    {
+      "attributes": {
+        "type": "Bank_Account__c",
+        "referenceId": "AcctRef4"
+      },
+      "Account_Type__c": "Savings",
+      "Balance__c": 250.0,
+      "Status__c": "Frozen",
+      "Bank_Customer__c": "@CustRef3",
+      "Branch__c": "@BranchRef2"
+    }
+  ]
+}

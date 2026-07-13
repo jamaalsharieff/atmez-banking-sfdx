@@ -1,0 +1,44 @@
+[
+  {
+    "sobject": "Branch__c",
+    "files": [
+      "Branch__c.json"
+    ]
+  },
+  {
+    "sobject": "Bank_Customer__c",
+    "files": [
+      "Bank_Customer__c.json"
+    ]
+  },
+  {
+    "sobject": "Bank_Account__c",
+    "files": [
+      "Bank_Account__c.json"
+    ]
+  },
+  {
+    "sobject": "Transaction__c",
+    "files": [
+      "Transaction__c.json"
+    ]
+  },
+  {
+    "sobject": "Loan__c",
+    "files": [
+      "Loan__c.json"
+    ]
+  },
+  {
+    "sobject": "Card__c",
+    "files": [
+      "Card__c.json"
+    ]
+  },
+  {
+    "sobject": "Beneficiary__c",
+    "files": [
+      "Beneficiary__c.json"
+    ]
+  }
+]

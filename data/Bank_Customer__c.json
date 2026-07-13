@@ -1,0 +1,43 @@
+{
+  "records": [
+    {
+      "attributes": {
+        "type": "Bank_Customer__c",
+        "referenceId": "CustRef1"
+      },
+      "First_Name__c": "Alicia",
+      "Last_Name__c": "Turner",
+      "Email__c": "alicia.turner@example.com",
+      "Phone__c": "4155559001",
+      "Date_of_Birth__c": "1988-03-14",
+      "National_ID_Masked__c": "XXX-XX-1234",
+      "KYC_Status__c": "Verified"
+    },
+    {
+      "attributes": {
+        "type": "Bank_Customer__c",
+        "referenceId": "CustRef2"
+      },
+      "First_Name__c": "Brian",
+      "Last_Name__c": "Ford",
+      "Email__c": "brian.ford@example.com",
+      "Phone__c": "5125559002",
+      "Date_of_Birth__c": "1975-11-02",
+      "National_ID_Masked__c": "XXX-XX-5678",
+      "KYC_Status__c": "Verified"
+    },
+    {
+      "attributes": {
+        "type": "Bank_Customer__c",
+        "referenceId": "CustRef3"
+      },
+      "First_Name__c": "Carla",
+      "Last_Name__c": "Nunez",
+      "Email__c": "carla.nunez@example.com",
+      "Phone__c": "4155559003",
+      "Date_of_Birth__c": "1993-07-22",
+      "National_ID_Masked__c": "XXX-XX-9012",
+      "KYC_Status__c": "Pending"
+    }
+  ]
+}

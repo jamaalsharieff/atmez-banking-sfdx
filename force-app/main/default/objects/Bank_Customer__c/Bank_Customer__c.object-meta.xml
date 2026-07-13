@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomObject xmlns="http://soap.sforce.com/2006/04/metadata">
+    <label>Bank Customer</label>
+    <pluralLabel>Bank Customers</pluralLabel>
+    <nameField>
+        <label>Customer Number</label>
+        <type>AutoNumber</type>
+        <displayFormat>CUST-{00000}</displayFormat>
+    </nameField>
+    <deploymentStatus>Deployed</deploymentStatus>
+    <sharingModel>ReadWrite</sharingModel>
+    <enableActivities>true</enableActivities>
+    <enableFeeds>false</enableFeeds>
+    <enableHistory>true</enableHistory>
+    <enableReports>true</enableReports>
+    <description>An account holder at the bank, with KYC status.</description>
+</CustomObject>

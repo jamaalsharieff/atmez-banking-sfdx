@@ -1,0 +1,28 @@
+{
+  "records": [
+    {
+      "attributes": {
+        "type": "Loan__c",
+        "referenceId": "LoanRef1"
+      },
+      "Loan_Type__c": "Auto",
+      "Principal_Amount__c": 22000.0,
+      "Interest_Rate__c": 5.4,
+      "Term_Months__c": 60,
+      "Status__c": "Approved",
+      "Bank_Customer__c": "@CustRef2"
+    },
+    {
+      "attributes": {
+        "type": "Loan__c",
+        "referenceId": "LoanRef2"
+      },
+      "Loan_Type__c": "Personal",
+      "Principal_Amount__c": 8000.0,
+      "Interest_Rate__c": 9.2,
+      "Term_Months__c": 24,
+      "Status__c": "Under Review",
+      "Bank_Customer__c": "@CustRef3"
+    }
+  ]
+}

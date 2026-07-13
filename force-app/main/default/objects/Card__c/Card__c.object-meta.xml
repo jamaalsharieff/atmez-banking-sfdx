@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomObject xmlns="http://soap.sforce.com/2006/04/metadata">
+    <label>Card</label>
+    <pluralLabel>Cards</pluralLabel>
+    <nameField>
+        <label>Card ID</label>
+        <type>AutoNumber</type>
+        <displayFormat>CARD-{00000}</displayFormat>
+    </nameField>
+    <deploymentStatus>Deployed</deploymentStatus>
+    <sharingModel>ReadWrite</sharingModel>
+    <enableActivities>true</enableActivities>
+    <enableFeeds>false</enableFeeds>
+    <enableHistory>true</enableHistory>
+    <enableReports>true</enableReports>
+    <description>A debit or credit card issued against a Bank Account.</description>
+</CustomObject>

@@ -1,0 +1,53 @@
+{
+  "records": [
+    {
+      "attributes": {
+        "type": "Transaction__c",
+        "referenceId": "TxnRef1"
+      },
+      "Transaction_Type__c": "Deposit",
+      "Amount__c": 2000.0,
+      "Balance_After__c": 4520.75,
+      "Timestamp__c": "2026-07-01T10:15:00.000Z",
+      "Description__c": "Payroll deposit",
+      "Bank_Account__c": "@AcctRef1"
+    },
+    {
+      "attributes": {
+        "type": "Transaction__c",
+        "referenceId": "TxnRef2"
+      },
+      "Transaction_Type__c": "Withdrawal",
+      "Amount__c": 150.0,
+      "Balance_After__c": 4370.75,
+      "Timestamp__c": "2026-07-03T14:00:00.000Z",
+      "Description__c": "ATM withdrawal",
+      "Bank_Account__c": "@AcctRef1"
+    },
+    {
+      "attributes": {
+        "type": "Transaction__c",
+        "referenceId": "TxnRef3"
+      },
+      "Transaction_Type__c": "Deposit",
+      "Amount__c": 500.0,
+      "Balance_After__c": 980.4,
+      "Timestamp__c": "2026-07-05T09:30:00.000Z",
+      "Description__c": "Check deposit",
+      "Bank_Account__c": "@AcctRef3"
+    },
+    {
+      "attributes": {
+        "type": "Transaction__c",
+        "referenceId": "TxnRef4"
+      },
+      "Transaction_Type__c": "Transfer Out",
+      "Amount__c": 100.0,
+      "Balance_After__c": 4270.75,
+      "Timestamp__c": "2026-07-08T11:00:00.000Z",
+      "Description__c": "Transfer to savings",
+      "Bank_Account__c": "@AcctRef1",
+      "Related_Account__c": "@AcctRef2"
+    }
+  ]
+}

@@ -1,0 +1,14 @@
+{
+  "records": [
+    {
+      "attributes": {
+        "type": "Beneficiary__c",
+        "referenceId": "BenRef1"
+      },
+      "Beneficiary_Name__c": "Morgan Ellis",
+      "Beneficiary_Account_Number__c": "ACC-000999",
+      "Nickname__c": "Roommate",
+      "Bank_Customer__c": "@CustRef1"
+    }
+  ]
+}

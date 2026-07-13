@@ -1,0 +1,77 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<Flow xmlns="http://soap.sforce.com/2006/04/metadata">
+    <apiVersion>61.0</apiVersion>
+    <assignments>
+        <name>Assign_Approved</name>
+        <label>Set Approved</label>
+        <locationX>314</locationX>
+        <locationY>240</locationY>
+        <assignmentItems>
+            <assignToReference>$Record.Status__c</assignToReference>
+            <operator>Assign</operator>
+            <value>
+                <stringValue>Approved</stringValue>
+            </value>
+        </assignmentItems>
+    </assignments>
+    <assignments>
+        <name>Assign_Under_Review</name>
+        <label>Set Under Review</label>
+        <locationX>530</locationX>
+        <locationY>240</locationY>
+        <assignmentItems>
+            <assignToReference>$Record.Status__c</assignToReference>
+            <operator>Assign</operator>
+            <value>
+                <stringValue>Under Review</stringValue>
+            </value>
+        </assignmentItems>
+    </assignments>
+    <decisions>
+        <name>Decision_Check_Amount</name>
+        <label>Check Loan Amount</label>
+        <locationX>422</locationX>
+        <locationY>132</locationY>
+        <defaultConnector>
+            <targetReference>Assign_Under_Review</targetReference>
+        </defaultConnector>
+        <defaultConnectorLabel>At or Above Threshold</defaultConnectorLabel>
+        <rules>
+            <name>Under_Threshold</name>
+            <conditionLogic>and</conditionLogic>
+            <conditions>
+                <leftValueReference>$Record.Principal_Amount__c</leftValueReference>
+                <operator>LessThan</operator>
+                <rightValue>
+                    <numberValue>10000.0</numberValue>
+                </rightValue>
+            </conditions>
+            <connector>
+                <targetReference>Assign_Approved</targetReference>
+            </connector>
+            <label>Under Threshold</label>
+        </rules>
+    </decisions>
+    <interviewLabel>Loan Approval Routing {!$Flow.CurrentDateTime}</interviewLabel>
+    <label>Loan Approval Routing</label>
+    <processType>AutoLaunchedFlow</processType>
+    <start>
+        <locationX>212</locationX>
+        <locationY>0</locationY>
+        <connector>
+            <targetReference>Decision_Check_Amount</targetReference>
+        </connector>
+        <filterLogic>and</filterLogic>
+        <object>Loan__c</object>
+        <recordTriggerType>Create</recordTriggerType>
+        <triggerType>RecordBeforeSave</triggerType>
+        <filters>
+            <field>Status__c</field>
+            <operator>EqualTo</operator>
+            <value>
+                <stringValue>Applied</stringValue>
+            </value>
+        </filters>
+    </start>
+    <status>Active</status>
+</Flow>
